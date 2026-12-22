@@ -1,0 +1,18 @@
+<div>
+
+  <textarea rows="2" cols="15" [(ngModel)]="textoDigitado"></textarea>
+
+  <button (click)="adicionar()">Adicionar</button>
+
+  <ul>
+    @for (item of listService.lista; track $index; let i = $index) { 
+      <li>
+        {{ item }} 
+        <button (click)="remover(i)">Remover</button>
+      </li>
+    } @empty {
+          <li>Adicione um item primeiro</li>
+    }
+  </ul>
+
+</div>
