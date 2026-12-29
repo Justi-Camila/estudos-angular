@@ -1,59 +1,57 @@
-# MiniList
+# Mini-list
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.3.
+- Projeto em Angular realizado para fins de estudos
 
-## Development server
+## O que o projeto faz?
 
-To start a local development server, run:
+- Adiciona em uma lista o item escrito na área de texto
+- Lista os itens adicionados
+- Mostra a mensagem "Adicione um item primeiro" quando a lista está vazia
+- Remove um item específico
+
+### App
+
+- Componente mãe, apenas irá chamar os componentes filhos
+
+### Adicionar
+
+- Componente com o comportamento para adicionar o item escrito na área de texto
+
+### Lista 
+
+- Componente com o comportamento para remover um item específico e listar os itens da lista
+
+### List Service
+
+- Guarda uma lista com os itens que foram adicionados
+- Método adicionar -> não permite que o texto adicionado seja vazio ou apenas com espaços
+- Método remover -> remove apenas o item em que o botão foi acionado
+
+## Como rodar?
+
+- Clone o projeto utilizando o comando 
+
+```bash
+git clone https://github.com/Justi-Camila/estudos-angular.git
+```
+
+- Entre na pasta `mini-list` em `projeto-mini-list/mini-list`
+
+- Instale as dependências com o comando
+
+```bash
+npm install
+```
+
+- Escreva no terminal o seguinte comando e acesse a url `http://localhost:4200/`
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Aprendizado
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Cada pedaço do template leva consigo as variáveis e os métodos que ele usa
+- Sempre verificar os imports dos itens adicionados
+- NgModel utiliza o import `import { FormsModule } from '@angular/forms';`
+- O Adicionar e Lista leem o mesmo service para que os dois compartilhem da mesma lista

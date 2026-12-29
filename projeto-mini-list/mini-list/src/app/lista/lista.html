@@ -1,0 +1,11 @@
+  <!-- Pedaço 2 - listar e remover itens -->
+  <ul>
+    @for (item of listService.lista; track $index; let i = $index) { 
+      <li>
+        {{ item }} 
+        <button (click)="remover(i)">Remover</button>
+      </li>
+    } @empty {
+          <li>Adicione um item primeiro</li>
+    }
+  </ul>
